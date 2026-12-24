@@ -1,0 +1,8 @@
+tickers:
+  - AAPL
+  - MSFT
+  - SPY
+start_date: "2022-01-01"
+end_date: "2026-12-01"
+confidence_level: 0.95
+seed: 42
