@@ -3,6 +3,7 @@
 Reproducible financial risk, bootstrap simulation, and capital-budgeting sensitivity lab built in Python, DuckDB/SQL, and Jupyter by a Business Analytics senior and incoming MBA Candidate (Finance, Fall 2027).
 
 ## Quickstart
+![Simulated 1-Year Portfolio Return Distribution](docs/simulation_hist.png)
 Run these commands from the repo root:
 
 - `source .venv/bin/activate`
